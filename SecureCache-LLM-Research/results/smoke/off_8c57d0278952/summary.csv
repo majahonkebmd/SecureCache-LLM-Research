@@ -1,3 +1,0 @@
-test,cache_mode,expected_hit,ttft_ms,latency_ms,queried_tokens,cached_tokens,hit_rate,passed
-no_cache_first,off,False,198.568,321.484,0,0,,True
-no_cache_repeat,off,False,54.953,181.139,0,0,,True

@@ -1,2 +1,0 @@
-vllm backend process (historical M1; machine-local paths and process ID omitted)
-.venv/bin/python .venv/bin/vllm serve --config server/server_config.yaml --enable-prefix-caching

@@ -1,5 +1,0 @@
-HTTP/1.1 200 OK
-server: uvicorn
-content-length: 0
-vary: Origin
-

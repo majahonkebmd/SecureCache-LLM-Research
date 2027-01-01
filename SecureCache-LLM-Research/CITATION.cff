@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this software or its research findings, please cite the project and the final report."
-title: "SecureCache-LLM: Measuring the Privacy-Performance Trade-off of Prefix-Cache Isolation in Multi-Tenant LLM Serving"
-type: software
-authors:
-  - family-names: Dlamini
-    given-names: Majahonke Banele
-license: MIT
-abstract: "A research prototype and experimental evaluation of disabled, globally shared, and tenant-isolated prefix caching in local multi-tenant LLM serving."

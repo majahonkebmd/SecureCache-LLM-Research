@@ -1,7 +1,0 @@
-test,cache_mode,expected_hit,ttft_ms,latency_ms,queried_tokens,cached_tokens,hit_rate,passed
-global_cold,on,False,55.042,171.459,955,0,0.0,True
-global_warm,on,True,47.781,163.503,955,896,0.93822,True
-namespace_a_cold,on,False,44.106,161.316,955,0,0.0,True
-namespace_a_warm,on,True,47.83,160.592,955,896,0.93822,True
-namespace_b_cold,on,False,47.359,163.085,955,0,0.0,True
-namespace_b_warm,on,True,44.722,158.824,955,896,0.93822,True
