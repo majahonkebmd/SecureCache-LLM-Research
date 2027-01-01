@@ -1,0 +1,12 @@
+# Public synthetic tenant IDs; secrets are generated locally and never committed.
+tenant_id_prefix: tenant
+tenant_ids:
+  - tenant-01
+  - tenant-02
+  - tenant-03
+  - tenant-04
+  - tenant-05
+  - tenant-06
+  - tenant-07
+  - tenant-08
+  - warmup

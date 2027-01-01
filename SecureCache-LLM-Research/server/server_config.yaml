@@ -1,0 +1,30 @@
+# SecureCache-LLM
+# Inference engine configuration
+# vLLM version: 0.35.0
+
+model: "Qwen/Qwen2.5-0.5B-Instruct"
+revision: "7ae557604adf67be50417f59c2c2f167def9a775"
+
+tokenizer: "Qwen/Qwen2.5-0.5B-Instruct"
+tokenizer-revision: "7ae557604adf67be50417f59c2c2f167def9a775"
+
+# Legacy loopback defaults (the final launcher overrides TCP with --uds)
+host: "127.0.0.1"
+port: 8000
+
+# Model configuration
+dtype: "float16"
+max-model-len: 4096
+tensor-parallel-size: 1
+seed: 42
+
+# GPU resource management
+gpu-memory-utilization: 0.70
+max-num-seqs: 16
+enforce-eager: true
+
+# KV-cache configuration
+prefix-caching-hash-algo: "sha256"
+
+# Default mode; launch.sh can override this
+enable-prefix-caching: true

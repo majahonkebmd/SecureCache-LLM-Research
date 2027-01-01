@@ -1,0 +1,21 @@
+# M3 matched A/B/C experiment matrix; conditions are runner-controlled.
+policies: [A, B, C]
+model: Qwen/Qwen2.5-0.5B-Instruct
+model_revision: 7ae557604adf67be50417f59c2c2f167def9a775
+context_limit: 4096
+block_size: 64
+input_tokens: 1024
+max_output_tokens: 8
+tenant_counts: [2, 8]
+shared_prefix_percentages: [0, 75]
+requests_per_run: 30
+repetitions: 3
+seed: 42
+arrival_pattern: poisson
+requests_per_second: 8
+max_concurrency: 16
+warmup_requests: 2
+startup_timeout_s: 300
+metrics_timeout_s: 30
+gateway_url: http://127.0.0.1:8080
+backend_url: http://127.0.0.1:8000
