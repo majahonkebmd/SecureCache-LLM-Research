@@ -1,0 +1,31 @@
+test_config_rejects_missing_duplicate_and_invalid (test_authentication.CredentialTests.test_config_rejects_missing_duplicate_and_invalid) ... ok
+test_mapping (test_authentication.CredentialTests.test_mapping) ... ok
+test_missing_invalid_and_duplicate_authorization (test_authentication.GatewayAuthTests.test_missing_invalid_and_duplicate_authorization) ... ok
+test_reject_client_overrides (test_authentication.GatewayAuthTests.test_reject_client_overrides) ... ok
+test_tenant_spoof (test_authentication.GatewayAuthTests.test_tenant_spoof) ... ok
+test_valid_and_upstream_credential (test_authentication.GatewayAuthTests.test_valid_and_upstream_credential) ... ok
+test_bounded_concurrency (test_m2.AsyncTests.test_bounded_concurrency) ... ok
+test_client_stream (test_m2.AsyncTests.test_client_stream) ... ok
+test_gateway_backend_failure (test_m2.AsyncTests.test_gateway_backend_failure) ... ok
+test_gateway_validation_and_forwarding (test_m2.AsyncTests.test_gateway_validation_and_forwarding) ... ok
+test_incomplete_and_backend_errors (test_m2.AsyncTests.test_incomplete_and_backend_errors) ... ok
+test_audit_matched_pair_and_tampering (test_m2.MetricsTests.test_audit_matched_pair_and_tampering) ... ok
+test_enabled_and_disabled (test_m2.MetricsTests.test_enabled_and_disabled) ... ok
+test_logger_and_summary_gate (test_m2.MetricsTests.test_logger_and_summary_gate) ... ok
+test_wrong_mode_and_reset (test_m2.MetricsTests.test_wrong_mode_and_reset) ... ok
+test_reproducible_manifest (test_m2.WorkloadTests.test_reproducible_manifest) ... ok
+test_zero_overlap_and_matrix (test_m2.WorkloadTests.test_zero_overlap_and_matrix) ... ok
+test_fail_closed_without_configuration (test_policies.PolicyGatewayTests.test_fail_closed_without_configuration) ... ok
+test_forwarded_salts_and_streams (test_policies.PolicyGatewayTests.test_forwarded_salts_and_streams) ... ok
+test_real_unix_transport_with_mock_backend (test_policies.PolicyGatewayTests.test_real_unix_transport_with_mock_backend)
+Exercise the genuine private socket and production startup check, not GPU cache. ... ok
+test_a_is_disabled_and_b_global (test_policies.PolicyTests.test_a_is_disabled_and_b_global) ... ok
+test_c_stable_distinct_and_keyed (test_policies.PolicyTests.test_c_stable_distinct_and_keyed) ... ok
+test_invalid_policy_and_mode_mismatch (test_policies.PolicyTests.test_invalid_policy_and_mode_mismatch) ... ok
+test_isolation_expectations (test_policies.PolicyTests.test_isolation_expectations) ... ok
+test_socket_path_requires_private_owner_directory (test_policies.PolicyTests.test_socket_path_requires_private_owner_directory) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.294s
+
+OK

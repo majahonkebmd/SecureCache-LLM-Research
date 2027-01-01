@@ -1,0 +1,5 @@
+{
+  "shared_sentence": "Distributed services coordinate computing tasks and maintain consistent records. ",
+  "private_sentence": "This artificial inventory entry describes a simulated component, its status and its maintenance notes. ",
+  "query_template": "Summarize the document briefly for synthetic query {query_id}."
+}
